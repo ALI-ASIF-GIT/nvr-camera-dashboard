@@ -1,0 +1,35 @@
+# Local database, encryption keys, exports, and runtime state
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.key
+*.secret
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Generated standalone previews
+dist/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# Local backups and editor-generated snapshots
+backup-*/
+*.bak*
+
+# Editor / OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+go2rtc.exe
+go2rtc.yaml
+go2rtc.yaml.bak*
