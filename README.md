@@ -1,6 +1,23 @@
 # NVR Camera Dashboard
 
-A dashboard for managing authorized access to cameras connected to network video recorders (NVRs). Built by Asif Ali. This repository contains application source; local deployment configuration and runtime data are excluded.
+<p align="center">
+  <img src="assets/nvr-dashboard-banner.svg" alt="Animated illustration of a secure camera dashboard and connected camera network" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FastAPI-Python-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI and Python">
+  <img src="https://img.shields.io/badge/Access-Role%20%26%20Area%20Scoped-6A5ACD?style=for-the-badge" alt="Role and area scoped access">
+  <img src="https://img.shields.io/badge/Streams-go2rtc-F4A62A?style=for-the-badge" alt="go2rtc camera streams">
+</p>
+
+<p align="center">
+  <b>One dashboard for authorized camera access.</b><br>
+  Built by <b>Asif Ali</b> · Public source snapshot with organization-specific branding and deployment data removed.
+</p>
+
+<p align="center"><a href="#dashboard-capabilities">Capabilities</a> · <a href="#how-a-camera-view-works">Architecture</a> · <a href="#run-the-real-local-app-windows-powershell">Run locally</a></p>
+
+A dashboard for managing authorized access to cameras connected to network video recorders (NVRs). Local deployment configuration and runtime data are excluded.
 
 ## The problem
 

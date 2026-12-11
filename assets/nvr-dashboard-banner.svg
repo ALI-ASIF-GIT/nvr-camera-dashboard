@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">NVR Camera Dashboard</title>
+  <desc id="desc">Animated illustration of cameras connecting through a secure, role-based dashboard.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A1A1F"/><stop offset="1" stop-color="#2D2B55"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#34315F"/><stop offset="1" stop-color="#211F32"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#F4A62A" stop-opacity="0"/><stop offset=".5" stop-color="#F4A62A"/><stop offset="1" stop-color="#A678B9" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <path d="M0 280C190 210 274 349 473 275S779 206 930 268s184 17 270-20v112H0Z" fill="#17171D" fill-opacity=".56"/>
+  <circle cx="1088" cy="66" r="106" fill="#A678B9" fill-opacity=".08"/>
+  <circle cx="1088" cy="66" r="70" stroke="#A678B9" stroke-opacity=".16"/>
+  <text x="64" y="76" fill="#A678B9" font-family="Space Grotesk,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">CAMERA OPERATIONS · ONE SECURE VIEW</text>
+  <text x="60" y="151" fill="#F0D9B5" font-family="Space Grotesk,Arial,sans-serif" font-size="47" font-weight="700">NVR Camera Dashboard</text>
+  <text x="64" y="190" fill="#D5C8D8" font-family="Space Grotesk,Arial,sans-serif" font-size="18">Scoped camera access. Clear ownership. An auditable workflow.</text>
+  <g font-family="Space Grotesk,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1">
+    <rect x="64" y="224" width="130" height="34" rx="17" fill="#34315F" stroke="#6A5ACD" stroke-opacity=".7"/><text x="83" y="246" fill="#F0D9B5">ROLE BASED</text>
+    <rect x="206" y="224" width="140" height="34" rx="17" fill="#34315F" stroke="#6A5ACD" stroke-opacity=".7"/><text x="225" y="246" fill="#F0D9B5">AREA SCOPED</text>
+    <rect x="358" y="224" width="136" height="34" rx="17" fill="#34315F" stroke="#6A5ACD" stroke-opacity=".7"/><text x="377" y="246" fill="#F0D9B5">AUDIT READY</text>
+  </g>
+  <text x="64" y="316" fill="#A678B9" font-family="Space Grotesk,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">BUILT BY ASIF ALI</text>
+  <g transform="translate(625 42)">
+    <rect width="515" height="276" rx="20" fill="#17171D" fill-opacity=".77" stroke="#A678B9" stroke-opacity=".38"/>
+    <text x="24" y="32" fill="#D5C8D8" font-family="Space Grotesk,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">LIVE NETWORK MAP</text>
+    <g stroke="#A678B9" stroke-opacity=".55" stroke-width="2" stroke-dasharray="5 8">
+      <path d="M93 105C152 105 168 132 216 132"/><path d="M93 208C151 208 168 151 216 144"/><path d="M422 105C362 105 348 132 300 132"/><path d="M422 208C362 208 348 151 300 144"/>
+      <path d="M94 105C145 105 167 122 216 128"><animate attributeName="stroke-dashoffset" values="0;-52" dur="2.2s" repeatCount="indefinite"/></path>
+      <path d="M94 208C151 208 168 151 216 144"><animate attributeName="stroke-dashoffset" values="0;-52" dur="2.8s" repeatCount="indefinite"/></path>
+      <path d="M422 105C362 105 348 132 300 132"><animate attributeName="stroke-dashoffset" values="0;52" dur="2.5s" repeatCount="indefinite"/></path>
+      <path d="M422 208C362 208 348 151 300 144"><animate attributeName="stroke-dashoffset" values="0;52" dur="3s" repeatCount="indefinite"/></path>
+    </g>
+    <g fill="url(#panel)" stroke="#A678B9" stroke-opacity=".55">
+      <rect x="25" y="77" width="118" height="54" rx="10"/><rect x="25" y="180" width="118" height="54" rx="10"/>
+      <rect x="372" y="77" width="118" height="54" rx="10"/><rect x="372" y="180" width="118" height="54" rx="10"/>
+    </g>
+    <g fill="#F4A62A" filter="url(#glow)">
+      <circle cx="40" cy="92" r="3"/><circle cx="387" cy="92" r="3"/><circle cx="40" cy="195" r="3"/><circle cx="387" cy="195" r="3"/>
+      <circle cx="159" cy="105" r="3"><animate attributeName="opacity" values=".35;1;.35" dur="1.6s" repeatCount="indefinite"/></circle>
+      <circle cx="352" cy="174" r="3"><animate attributeName="opacity" values="1;.25;1" dur="1.9s" repeatCount="indefinite"/></circle>
+    </g>
+    <g fill="#F0D9B5" font-family="Space Grotesk,Arial,sans-serif" font-size="11" font-weight="600">
+      <text x="48" y="110">CAMERA 01</text><text x="48" y="213">CAMERA 02</text><text x="395" y="110">CAMERA 03</text><text x="395" y="213">CAMERA 04</text>
+    </g>
+    <rect x="204" y="102" width="108" height="79" rx="18" fill="#2D2B55" stroke="#F4A62A" stroke-opacity=".8"/>
+    <circle cx="258" cy="141" r="28" stroke="#A678B9" stroke-opacity=".65"><animate attributeName="r" values="24;31;24" dur="2.4s" repeatCount="indefinite"/></circle>
+    <g stroke="#F0D9B5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M241 132a3 3 0 0 1 3-3h11l4 5h13a3 3 0 0 1 3 3v15a3 3 0 0 1-3 3h-28a3 3 0 0 1-3-3z"/>
+      <circle cx="258" cy="144" r="7" stroke="#F4A62A"/><path d="M251 171h14" stroke="#A678B9"/>
+    </g>
+    <text x="223" y="199" fill="#F0D9B5" font-family="Space Grotesk,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">DASHBOARD</text>
+    <rect x="24" y="248" width="466" height="1" fill="url(#beam)"/>
+    <text x="25" y="267" fill="#A678B9" font-family="Space Grotesk,Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1.3">NVR → LOCATION → AREA → CAMERA</text>
+    <circle cx="474" cy="263" r="4" fill="#F4A62A"><animate attributeName="opacity" values="1;.4;1" dur="1.8s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
